@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    min-height:100vh;
+}
+
+/* Header */
+
+header{
+    background:#1d3557;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+/* Main */
+
+main{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+/* Search */
+
+.search-section{
+    margin-bottom:20px;
+}
+
+.search-section input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+/* Event Cards */
+
+.event-container{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:20px;
+    margin-top:20px;
+}
+
+.event-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-5px);
+}
+
+.event-card h3{
+    margin-bottom:10px;
+}
+
+.event-card p{
+    margin-bottom:10px;
+}
+
+/* Upcoming Event */
+
+.upcoming{
+    border-left:6px solid green;
+}
+
+/* Past Event */
+
+.past{
+    background:#d3d3d3;
+    border-left:6px solid gray;
+}
+
+/* Form */
+
+.form-section{
+    margin-top:40px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-section h2{
+    margin-bottom:15px;
+}
+
+.form-section input,
+.form-section textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.form-section textarea{
+    height:120px;
+    resize:none;
+}
+
+/* Buttons */
+
+button{
+    background:#1d3557;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#457b9d;
+}
+
+.delete-btn{
+    background:red;
+}
+
+.delete-btn:hover{
+    background:darkred;
+}
+
+/* Warning */
+
+#warning{
+    color:red;
+    margin-bottom:10px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:30px;
+    background:#1d3557;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:1.5rem;
+    }
+
+}
